@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Run - Inicio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="carjs.js"></script>
+</head>
+<style>
+        :root {
+            --bulma-primary-h: 25;
+            --bulma-primary-s: 83;
+            --bulma-primary-l: 53.1;
+        }
+        .carrusel {
+            height:60vh;
+            width:100vw;
+            min-width:0;
+            position: relative;
+            overflow: hidden;
+        }
+        .carrusel-track {
+            position: relative;
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+           
+        }
+        .carrusel-item {
+            flex-shrink: 0;
+            flex-grow: 0;
+            position: relative;
+            width:100vw;
+            height:60vh;
+            overflow: hidden;
+        }
+        .carrusel-item img {
+            width:100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .carrusel-item div {
+            position: absolute;
+            top:50%;
+            left:50%;
+            transform: translate(-50%, -50%);
+            padding:5rem;
+            border-radius: 17px;
+            box-shadow: 3px 3px #000;
+            background-color: #ffffffaa;
+        }
+        .carrusel_right, .carrusel_left {
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            padding:3rem 1rem;
+            font-weight: bold;
+            background-color: #ffffffaa;
+            position: absolute;
+            z-index: 1000;
+            font-size:2rem;
+            box-shadow: 0px 0px 3px #000;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+        }
+        .carrusel_right {
+            border-top-left-radius: 27px;
+            border-bottom-left-radius: 27px;
+            right:0px;
+        }
+
+        .carrusel_left {
+            border-top-right-radius: 27px;
+            border-bottom-right-radius: 27px;
+            left:0px;
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="navbar is-transparent" role="navigation" aria-label="dropdown navigation">
+        <a class="navbar-item" href="#">
+            <img src="https://cdn-icons-png.flaticon.com/512/77/77521.png" alt="Barco" width="32" height="32">
+
+        </a>
+
+        <div class="navbar-item has-dropdown is-hoverable">
+            <a class="navbar-link">
+                Menú
+            </a>
+
+            <div class="navbar-dropdown is-boxed">
+                <a class="navbar-item">
+                    Inicio
+                </a>
+                <a href="servicios.html" class="navbar-item">
+                    Servicios
+                </a>
+                <a href="nosotros.html" class="navbar-item">
+                    Sobre Nosotros
+                </a>
+                <a href="contacto.html " class="navbar-item">
+                    Contacto
+                </a>
+                <hr class="navbar-divider">
+                <div class="navbar-item">
+                    Version 1.0.4
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section class="hero is-info">
+  <div class="hero-body">
+    <p class="title">Bienvenidos a Velocity Run</p>
+    <p class="subtitle">Zapatillas de alta calidad para corredores profesionales</p>
+  </div>
+</section>
+    <section class="carrusel">
+    <div class="carrusel-track">
+        
+        <div class="carrusel-item">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200" alt="Zapatilla 1">
+            <div class="has-text-centered">
+                <h2 class="title is-3">SpeedRun X1</h2>
+                <p class="subtitle">Ligereza y velocidad para competencia</p>
+                <a class="button is-primary is-medium has-text-grey-darker">Comprar ahora</a>
+            </div>
+        </div>
+        <div class="carrusel-item">
+            <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=1200" alt="Zapatilla 2">
+            <div class="has-text-centered">
+                <h2 class="title is-3">Urban Flex Pro</h2>
+                <p class="subtitle">Comodidad diaria con estilo moderno</p>
+                <a class="button is-primary is-medium has-text-grey-darker">Comprar ahora</a>
+            </div>
+        </div>
+        <div class="carrusel-item">
+            <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=1200" alt="Zapatilla 3">
+            <div class="has-text-centered">
+                <h2 class="title is-3">Marathon Elite</h2>
+                <p class="subtitle">Edición especial para corredores profesionales</p>
+                <a class="button is-primary is-medium has-text-grey-darker">Comprar ahora</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="title">Running</h2>
+        <div class="columns is-multiline">
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">SpeedRun X1</p>
+                    <p class="subtitle is-6">L 2,499</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Marathon Elite</p>
+                    <p class="subtitle is-6">L 3,299</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Runner Light</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">PowerStep</p>
+                    <p class="subtitle is-6">L 2,350</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Flex Runner</p>
+                    <p class="subtitle is-6">L 2,099</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+    
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Air Motion</p>
+                    <p class="subtitle is-6">L 2,899</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Street Runner</p>
+                    <p class="subtitle is-6">L 1,950</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Pro Athlete</p>
+                    <p class="subtitle is-6">L 3,150</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+    
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Training Flex</p>
+                    <p class="subtitle is-6">L 2,199</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Producto 10 -->
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</section>
+
+<section class="section has-background-light">
+    <div class="container">
+        <h2 class="title">Casual</h2>
+        <div class="columns is-multiline">
+            <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+                
+            </div>
+        </div>
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+                
+            </div>
+        </div>
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+                
+            </div>
+        </div>
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+                
+            </div>
+        </div>
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+                
+            </div>
+        </div>
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+                
+            </div>
+        </div>
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+                
+            </div>
+        </div>
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+                
+            </div>
+        </div>
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+                
+            </div>
+        </div>
+        <div class="column is-3">
+            <div class="card">
+                <figure class="image is-square">
+                    <img src="https://picsum.photos/200/300">
+                </figure>
+                <div class="card-content has-text-centered">
+                    <p class="title is-6">Urban Runner</p>
+                    <p class="subtitle is-6">L 2,050</p>
+                    <button class="button is-primary is-fullwidth has-background-success">Añadir al carrito</button>
+                </div>
+                
+            </div>
+        </div>
+
+        </div>
+
+        
+    </div>
+</section>
+    <div class="box">
+  <article class="media">
+    <div class="media-left">
+      <figure class="image is-64x64">
+        <img src="https://bulma.io/assets/images/placeholders/128x128.png" alt="Image" />
+      </figure>
+    </div>
+    <div class="media-content">
+      <div class="content">
+        <p>
+          <strong>Cristian Reyes</strong> <small>@cristianreyes</small>
+          <small>31m</small>
+          <br />
+          LLevo 8 años corriendo y estas zapatillas son las mejores que he probado, super cómodas y duraderas. Las recomiendo al 100% para cualquier corredor serio.
+        </p>
+      </div>
+      <nav class="level is-mobile">
+        <div class="level-left">
+          <a class="level-item" aria-label="reply">
+            <span class="icon is-small">
+              <i class="fas fa-reply" aria-hidden="true"></i>
+            </span>
+          </a>
+          <a class="level-item" aria-label="retweet">
+            <span class="icon is-small">
+              <i class="fas fa-retweet" aria-hidden="true"></i>
+            </span>
+          </a>
+          <a class="level-item" aria-label="like">
+            <span class="icon is-small">
+              <i class="fas fa-heart" aria-hidden="true"></i>
+            </span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </article>
+</div>
+    <footer class="footer has-background-dark has-text-light">
+        <div class="content has-text-centered">
+            <p>
+                <strong class="has-text-light">Velocity Run</strong> © 2026
+                <br>
+                Contacto: info@velocityrun.com | Tel: +504 9999-9999
+            </p>
+
+            <div class="mt-3">
+                <a class="has-text-light mr-4" href="#">
+                    <i class="fab fa-facebook fa-lg"></i>
+                </a>
+                <a class="has-text-light" href="#">
+                    <i class="fab fa-instagram fa-lg"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+
+
+</body>
+
+</html>
